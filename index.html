@@ -3,18 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Advar — demo fashion store</title>
+<title>Advaar — demo fashion store</title>
 <meta name="claude:search" content="A demo online store for a Pakistani clothing brand, with a cinematic hero slider, mega menu, product grid, quick view, cart, wishlist and search. Visitors browse unstitched lawn, ready-to-wear, formals, menswear, kids and shawls priced in rupees. Deep wine and marigold palette with illustrated garments on Mughal arches. Similar to an e-commerce fashion website or Shopify clothing theme.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Noto+Nastaliq+Urdu:wght@600&family=Spectral:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
-:root{color-scheme:light dark;--wine:#5b0e2d;--acc:light-dark(#5b0e2d,#f6c6c9);--wine2:#2e0716;--gold:#f2a900;--blush:light-dark(#f6e3df,#2a1219);--bg:light-dark(#ffffff,#12080c);--ink:light-dark(#1d1216,#f4ece9);--mute:light-dark(#6f6266,#b9a9ad);--line:light-dark(#eadfdd,#3a262d);--card:light-dark(#faf5f3,#1d1015);--ease:cubic-bezier(.7,0,.2,1)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--wine:#1c2a5e;--wine2:#111a3d;--acc:#d6176f;--gold:#f2b705;--blush:#efd9cc;--bg:#f6ebe2;--ink:#2b2827;--mute:#62574f;--line:#dcc4b3;--card:#efe0d5;--ease:cubic-bezier(.7,0,.2,1)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Spectral,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
 h2{font-size:clamp(32px,4.2vw,50px)}
 a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 svg{display:block}.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
@@ -35,29 +34,29 @@ svg{display:block}.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(16px,3vw,
 
 <style>
 #pre{position:fixed;inset:0;z-index:200;background:var(--wine2);display:grid;place-items:center;color:#fff;animation:preOut 1s var(--ease) 1.7s forwards;pointer-events:none}
-#pre b{display:flex;font:600 clamp(40px,8vw,84px)/1 "Cormorant Garamond",serif;letter-spacing:.12em;overflow:hidden}
+#pre b{display:flex;font:600 clamp(40px,8vw,84px)/1 "Rozha One",serif;letter-spacing:.12em;overflow:hidden}
 #pre b span{display:inline-block;transform:translateY(110%);animation:up .8s var(--ease) forwards}
 #pre i{display:block;height:1px;background:var(--gold);width:0;margin:18px auto 0;animation:grow 1.1s var(--ease) .5s forwards}
 @keyframes preOut{to{clip-path:inset(0 0 100% 0);visibility:hidden}}@keyframes up{to{transform:none}}@keyframes grow{to{width:100%}}
 </style>
-<div id="pre" aria-hidden="true"><div><b><span style="animation-delay:0.00s">A</span><span style="animation-delay:0.07s">D</span><span style="animation-delay:0.14s">V</span><span style="animation-delay:0.21s">A</span><span style="animation-delay:0.28s">R</span></b><i></i></div></div>
+<div id="pre" aria-hidden="true"><div><b><span style="animation-delay:0.00s">A</span><span style="animation-delay:0.07s">D</span><span style="animation-delay:0.14s">V</span><span style="animation-delay:0.21s">A</span><span style="animation-delay:0.28s">A</span><span style="animation-delay:0.35s">R</span></b><i></i><p class="pt">Tie your fashion knot</p></div></div>
 
 <style>
-.ann{background:var(--wine2);color:#f6e3df;font-size:13.5px;height:38px;display:flex;align-items:center;overflow:hidden;position:relative}
+.ann{background:var(--wine2);color:#f6ebe2;font-size:13.5px;height:38px;display:flex;align-items:center;overflow:hidden;position:relative}
 .ann .tk span{flex:none}.ann .tk{flex:none;display:flex;gap:60px;white-space:nowrap;animation:tick 32s linear infinite;padding-left:60px}
 .ann .tk span::before{content:"✦";color:var(--gold);margin-right:14px}
 @keyframes tick{to{transform:translateX(-50%)}}
-.ann select{position:absolute;right:12px;top:5px;height:28px;background:var(--wine2);color:#fff;border:1px solid #6b2a40;font:13px Jost,sans-serif;padding:0 6px}
+.ann select{position:absolute;right:12px;top:5px;height:28px;background:var(--wine2);color:#fff;border:1px solid #33416b;font:13px Jost,sans-serif;padding:0 6px}
 </style>
 <div class="ann"><div class="tk" id="tk"></div><select id="cur" aria-label="Currency"><option>PKR</option><option>USD</option></select></div>
 
 <style>
 header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);transition:box-shadow .4s}
-header.sc{box-shadow:0 10px 30px rgba(40,5,20,.08)}
+header.sc{box-shadow:0 10px 30px rgba(20,25,50,.08)}
 .hd{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:76px;transition:height .4s}
 header.sc .hd{height:62px}
-.logo{font:600 30px/1 "Cormorant Garamond",serif;letter-spacing:.16em;color:var(--wine);text-align:center}
-:root[data-theme=dark] .logo{color:#f6e3df}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .logo{color:#f6e3df}}
+.logo{font:600 30px/1 "Rozha One",serif;letter-spacing:.16em;color:var(--wine);text-align:center}
+
 .logo small{display:block;font:400 10px Jost,sans-serif;letter-spacing:.4em;color:var(--mute);margin-top:4px}
 .icons{display:flex;justify-content:flex-end;gap:4px}
 .icons button,.burger{position:relative;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;transition:background .3s}
@@ -69,21 +68,21 @@ nav.main>div{position:static}
 nav.main>div>a{display:flex;align-items:center;height:100%;font-size:15px;position:relative}
 nav.main>div>a::after{content:"";position:absolute;left:0;right:0;bottom:10px;height:1px;background:var(--acc);transform:scaleX(0);transition:transform .4s var(--ease)}
 nav.main>div:hover>a::after{transform:scaleX(1)}
-nav.main .sale{color:#c3122f;font-weight:500}
-.mega{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-top:1px solid var(--line);box-shadow:0 30px 50px rgba(40,5,20,.12);opacity:0;visibility:hidden;transform:translateY(10px);transition:.35s var(--ease)}
+nav.main .sale{color:#d6176f;font-weight:500}
+.mega{position:absolute;left:0;right:0;top:100%;background:var(--bg);border-top:1px solid var(--line);box-shadow:0 30px 50px rgba(20,25,50,.12);opacity:0;visibility:hidden;transform:translateY(10px);transition:.35s var(--ease)}
 nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:visible;transform:none}
 .mega .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 1.3fr;gap:28px;padding-top:30px;padding-bottom:34px}
 .mega h4{margin:0 0 10px;font:500 15px Jost,sans-serif;color:var(--acc)}
 .mega a{display:block;padding:5px 0;color:var(--mute);font-size:15px;transition:color .2s,transform .3s}.mega a:hover{color:var(--ink);transform:translateX(4px)}
 .promo{position:relative;overflow:hidden;aspect-ratio:4/3}.promo svg{width:100%;height:100%;transition:transform 1.2s var(--ease)}.promo:hover svg{transform:scale(1.06)}
-.promo span{position:absolute;left:16px;bottom:14px;color:#fff;font:600 24px "Cormorant Garamond",serif}
+.promo span{position:absolute;left:16px;bottom:14px;color:#fff;font:600 24px "Rozha One",serif}
 .burger{display:none}
 @media(max-width:980px){nav.main{display:none}.burger{display:grid}.icons .hide-m{display:none}.logo{font-size:24px}}
 </style>
 <header id="hdr">
  <div class="wrap hd">
   <div><button class="burger" data-open="mnav" aria-label="Open menu"><svg class="ico" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button></div>
-  <a href="#top" class="logo">ADVAR<small>EST. 2026</small></a>
+  <a href="#top" class="logo"><span class="lw"><svg class="lr" viewBox="0 0 20 40" aria-hidden="true"><path d="M14 39Q3 28 7 3" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><ellipse cx="4" cy="9" rx="2" ry="4.4" transform="rotate(-30 4 9)"/><ellipse cx="11" cy="11" rx="2" ry="4.4" transform="rotate(35 11 11)"/><ellipse cx="3" cy="17" rx="2" ry="4.4" transform="rotate(-40 3 17)"/><ellipse cx="11" cy="19" rx="2" ry="4.4" transform="rotate(40 11 19)"/><ellipse cx="4" cy="25" rx="2" ry="4.4" transform="rotate(-50 4 25)"/><ellipse cx="13" cy="27" rx="2" ry="4.4" transform="rotate(45 13 27)"/><ellipse cx="7" cy="32" rx="2" ry="4" transform="rotate(-60 7 32)"/></g></svg>ADVAAR<svg class="lr rr" viewBox="0 0 20 40" aria-hidden="true"><path d="M14 39Q3 28 7 3" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><ellipse cx="4" cy="9" rx="2" ry="4.4" transform="rotate(-30 4 9)"/><ellipse cx="11" cy="11" rx="2" ry="4.4" transform="rotate(35 11 11)"/><ellipse cx="3" cy="17" rx="2" ry="4.4" transform="rotate(-40 3 17)"/><ellipse cx="11" cy="19" rx="2" ry="4.4" transform="rotate(40 11 19)"/><ellipse cx="4" cy="25" rx="2" ry="4.4" transform="rotate(-50 4 25)"/><ellipse cx="13" cy="27" rx="2" ry="4.4" transform="rotate(45 13 27)"/><ellipse cx="7" cy="32" rx="2" ry="4" transform="rotate(-60 7 32)"/></g></svg></span><small>Tie your fashion knot</small></a>
   <div class="icons">
    <button data-open="srch" aria-label="Search"><svg class="ico" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
    <button class="hide-m" data-open="acct" aria-label="Account"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></button>
@@ -95,14 +94,14 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 </header>
 
 <style>
-#hero{position:relative;height:min(88vh,860px);min-height:560px;overflow:hidden;background:#12040a;color:#fff}
+#hero{position:relative;height:min(88vh,860px);min-height:560px;overflow:hidden;background:#0d1226;color:#fff}
 .sl{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity 1.4s var(--ease),visibility 1.4s}
 .sl.on{opacity:1;visibility:visible}
 .sl .bg{position:absolute;inset:0}.sl .bg svg{width:100%;height:100%}
 .sl.on .bg{animation:kb 9s linear forwards}@keyframes kb{from{transform:scale(1.14) translateX(2%)}to{transform:scale(1)}}
 .rays{position:absolute;inset:-20%;background:conic-gradient(from 200deg at 70% -10%,transparent 0 40%,rgba(255,220,160,.16) 44%,transparent 48%,rgba(255,220,160,.1) 53%,transparent 57%);animation:sway 10s ease-in-out infinite alternate;mix-blend-mode:screen;pointer-events:none}
 @keyframes sway{to{transform:rotate(6deg)}}
-.scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,2,6,.8) 0,rgba(10,2,6,.35) 45%,transparent 70%),linear-gradient(0deg,rgba(10,2,6,.6),transparent 40%)}
+.scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,22,.8) 0,rgba(8,10,22,.35) 45%,transparent 70%),linear-gradient(0deg,rgba(8,10,22,.6),transparent 40%)}
 .grain{position:absolute;inset:-50%;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)' opacity='.5'/></svg>");opacity:.13;animation:gr .6s steps(3) infinite;pointer-events:none;mix-blend-mode:overlay}
 @keyframes gr{33%{transform:translate(-4%,3%)}66%{transform:translate(3%,-5%)}}
 .lb::before,.lb::after{content:"";position:absolute;left:0;right:0;height:14vh;background:#000;z-index:5;animation:lbx 1.6s var(--ease) 1.9s forwards}
@@ -114,20 +113,20 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 @keyframes rise{to{opacity:1;transform:none}}
 .ht .k{color:var(--gold);font-size:15px;margin:0 0 14px}
 .ht h1{font-size:clamp(42px,6.2vw,86px);max-width:12ch;font-weight:500}
-.ht h1 em{color:#f6c6c9}
-.ht p.s{max-width:42ch;color:#e9d9dc;margin:18px 0 28px;font-size:17px}
+.ht h1 em{color:#f0c76a}
+.ht p.s{max-width:42ch;color:#e8e0cc;margin:18px 0 28px;font-size:17px}
 .ht .cta{display:flex;flex-wrap:wrap;gap:12px}
 .petal{position:absolute;top:-5%;width:10px;height:14px;border-radius:70% 0;background:var(--gold);opacity:.7;z-index:2;animation:fall linear infinite;pointer-events:none}
 @keyframes fall{to{transform:translate(-120px,110vh) rotate(540deg)}}
 .hnav{position:absolute;z-index:6;left:0;right:0;bottom:22px}
 .hnav .wrap{display:flex;align-items:center;gap:16px;padding-right:90px}
 .bars{display:flex;gap:10px;flex:1}
-.bars button{flex:1;max-width:200px;text-align:left;font-size:13px;color:#e9d9dc;padding:10px 0}
+.bars button{flex:1;max-width:200px;text-align:left;font-size:13px;color:#e8e0cc;padding:10px 0}
 .bars i{display:block;height:2px;background:rgba(255,255,255,.25);margin-bottom:8px;overflow:hidden}
 .bars i b{display:block;height:100%;width:0;background:var(--gold)}
 .arr{width:46px;height:46px;border:1px solid rgba(255,255,255,.35);border-radius:50%;display:grid;place-items:center;color:#fff;transition:background .3s,border-color .3s}
 .arr:hover{background:var(--gold);border-color:var(--gold);color:#1d1216}
-@media(max-width:640px){.bars button span{display:none}.scrim{background:linear-gradient(0deg,rgba(10,2,6,.9) 10%,rgba(10,2,6,.2) 70%)}}
+@media(max-width:640px){.bars button span{display:none}.scrim{background:linear-gradient(0deg,rgba(8,10,22,.9) 10%,rgba(8,10,22,.2) 70%)}}
 </style>
 <section id="hero" class="lb" aria-roledescription="carousel" aria-label="Featured collections">
  <div id="slides"></div>
@@ -187,9 +186,9 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 .pc .pi .b{opacity:0;transform:scale(1.08)}
 .pc:hover .pi .b{opacity:1;transform:none}.pc:hover .pi .a{transform:scale(1.05)}
 .tag{position:absolute;top:12px;left:12px;z-index:2;font-size:12.5px;padding:4px 10px;background:#fff;color:var(--wine);font-weight:500}
-.tag.sale{background:#c3122f;color:#fff}
+.tag.sale{background:#d6176f;color:#fff}
 .wl{position:absolute;top:8px;right:8px;z-index:2;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.85);color:#1d1216;display:grid;place-items:center;transition:transform .3s}
-.wl:hover{transform:scale(1.1)}.wl.on svg{fill:#c3122f;stroke:#c3122f}
+.wl:hover{transform:scale(1.1)}.wl.on svg{fill:#d6176f;stroke:#d6176f}
 .qa{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;display:flex;gap:6px;transform:translateY(130%);transition:transform .5s var(--ease)}
 .pc:hover .qa,.pc:focus-within .qa{transform:none}
 .qa .btn{flex:1;background:rgba(255,255,255,.92);color:#1d1216;border-color:transparent;padding:0 8px}
@@ -197,7 +196,7 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 @media(hover:none){.qa{transform:none}.qa .btn:first-child{display:none}}
 .pc h3{font-size:22px;margin-top:14px}
 .pc .pd{margin:2px 0 4px;color:var(--mute);font-size:14.5px}
-.pc .pp{margin:0;font-size:15.5px}.pc .pp s{color:var(--mute);margin-right:6px}.pc .pp b{font-weight:500}.pc .pp .red{color:#c3122f}
+.pc .pp{margin:0;font-size:15.5px}.pc .pp s{color:var(--mute);margin-right:6px}.pc .pp b{font-weight:500}.pc .pp .red{color:#d6176f}
 .dots{display:flex;gap:6px;margin-top:8px}.dots i{width:14px;height:14px;border-radius:50%;border:1px solid var(--line)}
 .demo{font-size:13px;color:var(--mute);margin:30px 0 0}
 </style>
@@ -213,11 +212,11 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 .feat{position:relative;min-height:620px;display:grid;align-items:center;overflow:hidden;color:#fff;background:var(--wine2)}
 .feat .art{position:absolute;inset:-12% 0;will-change:transform}.feat .art svg{width:100%;height:100%}
 .feat .wrap{position:relative;z-index:2;width:100%}
-.feat .box{max-width:520px;padding:clamp(28px,4vw,50px);background:rgba(20,3,10,.55);backdrop-filter:blur(8px);border:1px solid rgba(242,169,0,.35)}
-.feat .k{color:var(--gold);margin:0 0 12px}.feat p{color:#ead7db}
+.feat .box{max-width:520px;padding:clamp(28px,4vw,50px);background:rgba(12,18,40,.62);backdrop-filter:blur(8px);border:1px solid rgba(217,162,27,.35)}
+.feat .k{color:var(--gold);margin:0 0 12px}.feat p{color:#e3dccb}
 .cd{display:flex;gap:12px;margin:22px 0 28px}
 .cd div{min-width:70px;text-align:center;border:1px solid rgba(255,255,255,.2);padding:12px 6px}
-.cd b{display:block;font:600 36px/1 "Cormorant Garamond",serif;color:#fff}.cd span{font-size:12.5px;color:#d9c3c8}
+.cd b{display:block;font:600 36px/1 "Rozha One",serif;color:#fff}.cd span{font-size:12.5px;color:#cfc6b0}
 </style>
 <section class="feat" id="sale">
  <div class="art" id="featArt"></div>
@@ -237,7 +236,7 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 .lk article svg{width:100%;height:100%;transition:transform 1.4s var(--ease)}
 .lk article:hover svg{transform:scale(1.06)}
 .lk .cap{position:absolute;inset:auto 0 0;padding:60px 20px 20px;background:linear-gradient(0deg,rgba(15,3,8,.85),transparent)}
-.lk .cap h3{font-size:28px}.lk .cap p{margin:4px 0 14px;color:#e6d4d8;font-size:14.5px}
+.lk .cap h3{font-size:28px}.lk .cap p{margin:4px 0 14px;color:#e3dccb;font-size:14.5px}
 .lnav{display:flex;gap:10px}.lnav .arr{color:var(--ink);border-color:var(--line)}
 </style>
 <section class="sec" id="look"><div class="wrap">
@@ -253,15 +252,15 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 .draw path,.draw circle{stroke-dasharray:900;stroke-dashoffset:900}
 .in .draw path,.in .draw circle{animation:dr 3.5s var(--ease) forwards}@keyframes dr{to{stroke-dashoffset:0}}
 .steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:30px 0}
-.steps div{border-top:1px solid var(--acc);padding-top:12px}.steps b{font:600 22px "Cormorant Garamond",serif;color:var(--acc);display:block}
+.steps div{border-top:1px solid var(--acc);padding-top:12px}.steps b{font:600 22px "Rozha One",serif;color:var(--acc);display:block}
 .steps span{color:var(--mute);font-size:14.5px}
 @media(max-width:800px){.craft .wrap{grid-template-columns:1fr}}
 </style>
 <section class="sec craft" id="story"><div class="wrap">
  <div class="art rv" id="craftArt"></div>
- <div class="rv"><h2>Every motif begins on a hand-carved block</h2>
-  <p style="color:var(--mute)">Our prints are stamped, dyed and finished by hand, so no two lengths of fabric are exactly alike. Here is how a piece travels from sketch to your wardrobe.</p>
-  <div class="steps"><div><b>Block carving</b><span>Sheesham wood carved into repeating motifs.</span></div><div><b>Dyeing</b><span>Small-batch colour, washed and sun-dried.</span></div><div><b>Embroidery</b><span>Tilla, dabka and thread work stitched by hand.</span></div><div><b>Finishing</b><span>Pressed, checked and folded in tissue.</span></div></div>
+ <div class="rv"><h2>Minimal, made meaningful</h2>
+  <p style="color:var(--mute)">Every Advaar piece is made to order and embroidered by hand, so yours is stitched for you and nobody else. Here is how your order comes together.</p>
+  <div class="steps"><div><b>Pick your style</b><span>Choose a design and colour from the collection.</span></div><div><b>Share your size</b><span>Standard sizes or your own measurements.</span></div><div><b>Hand embroidery</b><span>Stitched by our artisans, motif by motif.</span></div><div><b>Tied with a knot</b><span>Packed, tied and sent to your door.</span></div></div>
   <button class="btn solid" data-f="all">Explore the collection <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
 </div></section>
 
@@ -269,23 +268,23 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 .ig{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 .ig a{position:relative;aspect-ratio:1;overflow:hidden}
 .ig a svg{width:100%;height:100%;transition:transform 1s var(--ease)}
-.ig a::after{content:"View post";position:absolute;inset:0;display:grid;place-items:center;background:rgba(46,7,22,.6);color:#fff;opacity:0;transition:opacity .4s}
+.ig a::after{content:"View post";position:absolute;inset:0;display:grid;place-items:center;background:rgba(18,28,59,.6);color:#fff;opacity:0;transition:opacity .4s}
 .ig a:hover::after{opacity:1}.ig a:hover svg{transform:scale(1.1)}
 @media(max-width:700px){.ig{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 <section class="sec" style="padding-top:0"><div class="wrap">
- <div class="sh rv" style="justify-content:center;text-align:center"><div><h2>Follow us @yourbrand</h2><p>Tag your look to be featured on our page.</p></div></div>
+ <div class="sh rv" style="justify-content:center;text-align:center"><div><h2>Follow us @advaar.pk</h2><p>Tag your look to be featured on our page.</p></div></div>
  <div class="ig" id="ig"></div>
 </div></section>
 
 <style>
 .news{background:var(--wine);color:#fff;text-align:center;position:relative;overflow:hidden}
-.news::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 0,rgba(242,169,0,.25),transparent 40%),radial-gradient(circle at 90% 100%,rgba(246,198,201,.2),transparent 40%)}
+.news::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 20% 0,rgba(217,162,27,.25),transparent 40%),radial-gradient(circle at 90% 100%,rgba(246,198,201,.2),transparent 40%)}
 .news .wrap{position:relative;max-width:720px}
-.news p{color:#ead7db}
+.news p{color:#e3dccb}
 .nf{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap;justify-content:center}
 .nf input{flex:1 1 260px;height:52px;padding:0 18px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:16px Jost,sans-serif}
-.nf input::placeholder{color:#d9c3c8}
+.nf input::placeholder{color:#cfc6b0}
 .ok{margin-top:14px;color:var(--gold);min-height:24px}
 </style>
 <section class="sec news"><div class="wrap rv">
@@ -296,27 +295,27 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 </div></section>
 
 <style>
-footer{background:var(--wine2);color:#d9c3c8;padding:70px 0 26px;font-size:15px}
+footer{background:var(--wine2);color:#cfc6b0;padding:70px 0 26px;font-size:15px}
 .fg{display:grid;grid-template-columns:1.4fr repeat(3,minmax(0,1fr)) 1.3fr;gap:30px}
 footer h4{color:#fff;font:500 16px Jost,sans-serif;margin:0 0 14px}
 footer .fg a{display:block;padding:4px 0;transition:color .2s}footer a:hover{color:var(--gold)}
 footer .logo{color:#fff;text-align:left}
-.soc{display:flex;gap:10px;margin-top:18px}.soc a{width:42px;height:42px;border:1px solid #5d2a3b;border-radius:50%;display:grid;place-items:center!important;padding:0!important}
-.pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.pay span{border:1px solid #5d2a3b;padding:4px 10px;font-size:13px}
-.fb{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid #4a1a2b;margin-top:50px;padding-top:22px;font-size:13.5px}
+.soc{display:flex;gap:10px;margin-top:18px}.soc a{width:42px;height:42px;border:1px solid #3a4a78;border-radius:50%;display:grid;place-items:center!important;padding:0!important}
+.pay{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.pay span{border:1px solid #3a4a78;padding:4px 10px;font-size:13px}
+.fb{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid #2b3966;margin-top:50px;padding-top:22px;font-size:13.5px}
 @media(max-width:900px){.fg{grid-template-columns:repeat(2,minmax(0,1fr))}.fg>div:first-child{grid-column:1/-1}}
 </style>
 <footer><div class="wrap">
  <div class="fg">
-  <div><div class="logo">ADVAR<small>EST. 2026</small></div><p style="max-width:34ch">Pakistani craft for modern wardrobes: unstitched, ready to wear and festive formals.</p>
-   <div class="soc"><a href="https://instagram.com" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a><a href="https://facebook.com" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a><a href="https://tiktok.com" aria-label="TikTok"><svg class="ico" viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/></svg></a><a href="https://youtube.com" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a></div></div>
+  <div><div class="logo"><span class="lw"><svg class="lr" viewBox="0 0 20 40" aria-hidden="true"><path d="M14 39Q3 28 7 3" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><ellipse cx="4" cy="9" rx="2" ry="4.4" transform="rotate(-30 4 9)"/><ellipse cx="11" cy="11" rx="2" ry="4.4" transform="rotate(35 11 11)"/><ellipse cx="3" cy="17" rx="2" ry="4.4" transform="rotate(-40 3 17)"/><ellipse cx="11" cy="19" rx="2" ry="4.4" transform="rotate(40 11 19)"/><ellipse cx="4" cy="25" rx="2" ry="4.4" transform="rotate(-50 4 25)"/><ellipse cx="13" cy="27" rx="2" ry="4.4" transform="rotate(45 13 27)"/><ellipse cx="7" cy="32" rx="2" ry="4" transform="rotate(-60 7 32)"/></g></svg>ADVAAR<svg class="lr rr" viewBox="0 0 20 40" aria-hidden="true"><path d="M14 39Q3 28 7 3" fill="none" stroke="currentColor" stroke-width="1.6"/><g fill="currentColor"><ellipse cx="4" cy="9" rx="2" ry="4.4" transform="rotate(-30 4 9)"/><ellipse cx="11" cy="11" rx="2" ry="4.4" transform="rotate(35 11 11)"/><ellipse cx="3" cy="17" rx="2" ry="4.4" transform="rotate(-40 3 17)"/><ellipse cx="11" cy="19" rx="2" ry="4.4" transform="rotate(40 11 19)"/><ellipse cx="4" cy="25" rx="2" ry="4.4" transform="rotate(-50 4 25)"/><ellipse cx="13" cy="27" rx="2" ry="4.4" transform="rotate(45 13 27)"/><ellipse cx="7" cy="32" rx="2" ry="4" transform="rotate(-60 7 32)"/></g></svg></span><small>Tie your fashion knot</small></div><p style="max-width:34ch">Minimal made meaningful. Hand-embroidered, made-to-order styles from Pakistan.</p>
+   <div class="soc"><a href="https://www.instagram.com/advaar.pk/" aria-label="Instagram"><svg class="ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a><a href="https://facebook.com" aria-label="Facebook"><svg class="ico" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a><a href="https://tiktok.com" aria-label="TikTok"><svg class="ico" viewBox="0 0 24 24"><path d="M14 3v11a4 4 0 1 1-4-4M14 3c0 3 2 5 5 5"/></svg></a><a href="https://youtube.com" aria-label="YouTube"><svg class="ico" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a></div></div>
   <div><h4>Shop</h4><a href="#shop" data-f="women">Women</a><a href="#shop" data-f="men">Men</a><a href="#shop" data-f="kids">Kids</a><a href="#shop" data-f="shawl">Shawls</a><a href="#shop" data-f="sale">Sale</a></div>
   <div><h4>Customer care</h4><a href="#" data-dlg="track">Track your order</a><a href="#" data-dlg="size">Size guide</a><a href="#" data-dlg="ret">Exchange &amp; returns</a><a href="#" data-dlg="faq">FAQs</a></div>
   <div><h4>Company</h4><a href="#story">Our story</a><a href="#story">Craft</a><a href="#" data-dlg="stores">Store locator</a><a href="#story">Careers</a></div>
-  <div><h4>Contact</h4><p style="margin:0">Phone: +92 300 0000000<br>Email: care@yourbrand.pk<br>Mon to Sat, 10am to 8pm</p>
+  <div><h4>Contact</h4><p style="margin:0">Phone: +92 300 0000000<br>Email: care@advaar.pk<br>Mon to Sat, 10am to 8pm</p>
    <div class="pay"><span>Visa</span><span>Mastercard</span><span>Cash on delivery</span><span>JazzCash</span><span>Easypaisa</span></div></div>
  </div>
- <div class="fb"><span>© 2026 Advar. Demo website, contact details are samples.</span><span><a href="#" data-dlg="ret">Shipping and returns</a> · <a href="#" data-dlg="faq">FAQs</a></span></div>
+ <div class="fb"><span>© 2026 Advaar. Demo website, contact details are samples.</span><span><a href="#" data-dlg="ret">Shipping and returns</a> · <a href="#" data-dlg="faq">FAQs</a></span></div>
 </div></footer>
 
 <style>
@@ -329,7 +328,7 @@ footer .logo{color:#fff;text-align:left}
 .ship{font-size:14px;margin-bottom:14px}.ship i{display:block;height:4px;background:var(--line);margin-top:8px}.ship i b{display:block;height:100%;background:var(--gold);transition:width .6s var(--ease)}
 .li{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line)}
 .li .t{aspect-ratio:3/4;overflow:hidden}.li .t svg{width:100%;height:100%}
-.li h4{margin:0;font:600 19px "Cormorant Garamond",serif}.li small{color:var(--mute)}
+.li h4{margin:0;font:600 19px "Rozha One",serif}.li small{color:var(--mute)}
 .qty{display:inline-flex;border:1px solid var(--line);margin-top:8px}.qty button{width:34px;height:34px}.qty span{width:30px;text-align:center;line-height:34px}
 .rm{font-size:13px;color:var(--mute);text-decoration:underline;align-self:start}
 .tot{display:flex;justify-content:space-between;font-size:18px;margin-bottom:6px}
@@ -341,17 +340,17 @@ footer .logo{color:#fff;text-align:left}
 <div class="ov" id="ov"></div>
 <aside class="dr" id="cart" aria-label="Shopping bag"><div class="dh"><h3>Your bag</h3><button class="x" data-close aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="db" id="cartB"></div><div class="df" id="cartF"></div></aside>
 <aside class="dr" id="wish" aria-label="Wishlist"><div class="dh"><h3>Wishlist</h3><button class="x" data-close aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="db" id="wishB"></div></aside>
-<aside class="dr left" id="mnav" aria-label="Menu"><div class="dh"><div class="logo" style="font-size:24px">ADVAR</div><button class="x" data-close aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="db" id="mnavB"></div></aside>
+<aside class="dr left" id="mnav" aria-label="Menu"><div class="dh"><div class="logo" style="font-size:24px">ADVAAR</div><button class="x" data-close aria-label="Close"><svg class="ico" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="db" id="mnavB"></div></aside>
 
 <style>
 #srch{position:fixed;inset:0 0 auto;z-index:95;background:var(--bg);padding:30px 0 40px;transform:translateY(-105%);transition:transform .6s var(--ease);max-height:90vh;overflow:auto}
 #srch.on{transform:none}
 .si{display:flex;align-items:center;gap:12px;border-bottom:2px solid var(--ink);padding-bottom:8px}
-.si input{flex:1;border:0;background:none;color:var(--ink);font:500 clamp(24px,3.4vw,40px) "Cormorant Garamond",serif;outline:none;height:56px}
+.si input{flex:1;border:0;background:none;color:var(--ink);font:500 clamp(24px,3.4vw,40px) "Rozha One",serif;outline:none;height:56px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.chips button{border:1px solid var(--line);border-radius:30px;padding:8px 14px;font-size:14px}
 .sr{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
 .sr button{text-align:left}.sr .t{aspect-ratio:3/4;overflow:hidden;margin-bottom:8px}.sr .t svg{width:100%;height:100%}
-.sr b{font:600 18px "Cormorant Garamond",serif;display:block}.sr span{font-size:14px;color:var(--mute)}
+.sr b{font:600 18px "Rozha One",serif;display:block}.sr span{font-size:14px;color:var(--mute)}
 .modal{position:fixed;z-index:96;left:50%;top:50%;width:min(980px,94vw);max-height:92vh;overflow:auto;background:var(--bg);transform:translate(-50%,-46%);opacity:0;visibility:hidden;transition:.5s var(--ease)}
 .modal.on{opacity:1;visibility:visible;transform:translate(-50%,-50%)}
 .modal>.x{position:absolute;top:10px;right:10px;z-index:3;background:var(--bg)}
@@ -389,6 +388,49 @@ table{border-collapse:collapse;width:100%}td,th{border-bottom:1px solid var(--li
 <a class="wa" href="https://wa.me/923000000000" aria-label="Chat on WhatsApp"><span>WhatsApp +92 300 0000000</span><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1z"/></svg></a>
 <button class="tt" id="tt" aria-label="Back to top"><svg class="ico" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
 
+<style id="heritage">
+body{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .5 0'/></filter><rect width='240' height='240' filter='url(%23n)' opacity='.35'/></svg>")}
+.strip,#shop,.feat,.craft,.news,footer{position:relative}
+#shop::before,.feat::before,.craft::before,.news::before,footer::before{content:"";position:absolute;left:0;right:0;top:0;height:18px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='18'><rect width='36' height='18' fill='%231c2a5e'/><path d='M18 2 25 9 18 16 11 9Z' fill='%23d6176f'/><circle cx='18' cy='9' r='2' fill='%23f2b705'/><circle cx='0' cy='9' r='2.5' fill='%23f6ebe2'/><circle cx='36' cy='9' r='2.5' fill='%23f6ebe2'/><path d='M0 1H36M0 17H36' stroke='%23f2b705' stroke-width='1'/></svg>") repeat-x;z-index:3}
+.news::before{inset:0 0 auto;height:18px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='36' height='18'><rect width='36' height='18' fill='%231c2a5e'/><path d='M18 2 25 9 18 16 11 9Z' fill='%23d6176f'/><circle cx='18' cy='9' r='2' fill='%23f2b705'/><circle cx='0' cy='9' r='2.5' fill='%23f6ebe2'/><circle cx='36' cy='9' r='2.5' fill='%23f6ebe2'/><path d='M0 1H36M0 17H36' stroke='%23f2b705' stroke-width='1'/></svg>") repeat-x}
+.sh h2::after,.feat h2::after,.craft h2::after,.news h2::after{content:"";display:block;width:110px;height:14px;margin-top:14px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='110' height='14'><path d='M0 7H40M70 7H110' stroke='%23d6176f'/><path d='M55 1 61 7 55 13 49 7Z' fill='%23f2b705'/><circle cx='44' cy='7' r='2' fill='%23d6176f'/><circle cx='66' cy='7' r='2' fill='%23d6176f'/></svg>") no-repeat}
+.news h2::after,[style*="center"] h2::after{margin-inline:auto}
+.ann{background:#1a1410;color:#efe0d5}.ann select{background:#1a1410}
+header{background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:3px double var(--line)}
+.logo{color:var(--wine);letter-spacing:.2em;font-size:34px}.logo small{font-family:Jost,sans-serif}
+nav.main{border-top:1px solid var(--line);font-family:Jost,sans-serif}
+.mega{background:var(--bg)}
+.btn{border-radius:0;outline:1px solid currentColor;outline-offset:3px;font-family:Jost,sans-serif}
+.btn.solid{outline-color:var(--wine)}.btn:hover{outline-color:var(--gold)}
+.btn::before{background:linear-gradient(90deg,var(--gold),#e9bf4f)}
+#hero .sl .bg{filter:sepia(.35) contrast(1.05) saturate(.9)}
+#hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;box-shadow:inset 0 0 180px 40px rgba(40,22,8,.75);background:radial-gradient(ellipse at center,transparent 55%,rgba(60,35,10,.35))}
+.ht h1{font-weight:400;line-height:1}.ht .k{font-family:Jost,sans-serif}
+.ht .k::before{content:"";display:inline-block;width:40px;height:1px;background:var(--gold);vertical-align:middle;margin-right:12px}
+.svc{background:var(--card);border-bottom:3px double var(--line)}
+.cat .im{border:1px solid var(--line);padding:6px;background:var(--card)}.cat .im svg{border-radius:200px 200px 0 0}
+.cat .im::after{inset:14px;border-color:rgba(217,162,27,.7)}
+.pc .pi{border:6px solid var(--card);outline:1px solid var(--line);background:var(--card)}
+.tag{background:var(--bg);color:var(--wine);border:1px dashed var(--wine);font-family:Jost,sans-serif;clip-path:polygon(8px 0,100% 0,100% 100%,8px 100%,0 50%);padding-left:14px}
+.tag.sale{clip-path:none;padding:6px 10px;background:rgba(239,229,208,.9);color:var(--acc);border:2px solid var(--acc);outline:1px solid var(--acc);outline-offset:2px;transform:rotate(-8deg);font:400 16px "Rozha One",serif}
+.pc .pp{font-family:Jost,sans-serif}
+.tabs button{font-family:Jost,sans-serif;border-radius:0}
+.feat .box{border:1px solid rgba(217,162,27,.6);outline:1px solid rgba(217,162,27,.35);outline-offset:6px}
+.craft{background:var(--card)}
+.lk article{border:6px solid var(--card);outline:1px solid var(--line)}
+.ig a{border:4px solid var(--card)}
+.news{background:var(--wine)}
+footer{padding-top:84px}
+.modal,.dr,#srch{background:var(--bg)}
+.toast{font-family:Jost,sans-serif}
+.logo .lw{display:inline-flex;align-items:center;gap:8px}.logo .lr{width:15px;height:30px;flex:none}.logo .rr{transform:scaleX(-1)}
+.logo small{letter-spacing:.28em;font-size:9.5px}
+footer .logo .lw{justify-content:flex-start}
+@media(max-width:980px){.logo{font-size:23px!important;letter-spacing:.12em}.logo .lr{width:10px;height:20px}.logo small{font-size:8.5px}}
+#pre{background:#2b2827}#pre .pt{font:400 13px Jost,sans-serif;letter-spacing:.35em;color:#efd9cc;text-align:center;margin:14px 0 0;opacity:0;animation:rise .8s .7s forwards}
+.ur{display:inline-block;font:600 30px/2.2 "Noto Nastaliq Urdu",serif;color:#fff;background:var(--acc);padding:0 22px;border-radius:40px;transform:rotate(-6deg);margin:0 0 10px;box-shadow:4px 4px 0 var(--gold)}
+.sl.on .ht .wrap>*:nth-child(5){animation-delay:.6s}
+</style>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -446,22 +488,22 @@ function swatch(L,label){
 
 /* ---------- data (replace with real photos later) ---------- */
 const P=[
- {id:1,n:'Gulnar',d:'3 piece embroidered lawn',c:'unstitched',t:'new',p:8990,L:{b:['#f6e3df','#e7c3bb'],s:'#f6efe4',tr:'#b0263f',du:'#e7a1a8',pa:'#b0263f',pt:'floral'}},
- {id:2,n:'Sitara',d:'Embellished velvet formal',c:'formal',t:'new',p:24500,L:{b:['#2a0a16','#5b0e2d'],s:'#7a1131',tr:'#f2a900',du:'#a3324f',pa:'#4a0a20',pt:'paisley'}},
- {id:3,n:'Mehtab',d:'Printed khaddar kurta',c:'pret',t:'sale',p:4490,w:5990,L:{b:['#e3ecef','#bfd2d8'],s:'#1f4e5f',tr:'#f2a900',pa:'#f4efe6',pt:'check'}},
- {id:4,n:'Noor',d:'Organza festive pret',c:'formal',t:'',p:18900,L:{b:['#fbf3e9','#efd9bd'],s:'#efe1c8',tr:'#b07c22',du:'#f7ecd9',pa:'#efe1c8',pt:'plain'}},
- {id:5,n:'Rangeen',d:'2 piece printed lawn',c:'unstitched',t:'sale',p:3990,w:5490,L:{b:['#fff1dc','#ffd49a'],s:'#f28c28',tr:'#5b0e2d',du:'#ffd166',pa:'#5b0e2d',pt:'stripe'}},
- {id:6,n:'Zarbaft',d:'Jacquard kurta for men',c:'men',t:'new',p:7990,L:{b:['#ebe7e2','#cdc5bb'],s:'#2b2a33',tr:'#c9a24a',pa:'#f4efe6',pt:'chevron',m:1}},
- {id:7,n:'Shahzeb',d:'Embroidered waistcoat set',c:'men',t:'',p:12900,L:{b:['#1b1b1f','#3d3a44'],s:'#f4efe6',tr:'#c9a24a',pa:'#f4efe6',pt:'plain',m:1,v:'#5b0e2d'}},
- {id:8,n:'Pari',d:'Girls embroidered frock',c:'kids',t:'new',p:3490,L:{b:['#fde7ef','#f6c2d4'],s:'#f7a8c4',tr:'#ffffff',du:'#fde7ef',pa:'#f7a8c4',pt:'dots',k:1}},
- {id:9,n:'Chinar',d:'Pure wool embroidered shawl',c:'shawl',t:'new',p:9990,L:{b:['#3b2418','#6e4a33'],s:'#e8dccb',tr:'#8c2f1f',du:'#a8452e',pa:'#e8dccb',pt:'paisley',sh:1}},
- {id:10,n:'Saba',d:'Cambric 3 piece suit',c:'unstitched',t:'',p:6490,L:{b:['#eaf1f6','#c5d6e4'],s:'#3c5a99',tr:'#ffffff',du:'#9fb6dd',pa:'#3c5a99',pt:'floral'}},
- {id:11,n:'Dilkash',d:'Raw silk co-ord set',c:'pret',t:'sale',p:7190,w:8990,L:{b:['#fff7e0','#f1d98f'],s:'#d8a31a',tr:'#5b0e2d',pa:'#5b0e2d',pt:'paisley'}},
- {id:12,n:'Ahan',d:'Boys kurta pajama',c:'kids',t:'',p:2990,L:{b:['#e6efe9','#c4d8ca'],s:'#ffffff',tr:'#1f4e5f',pa:'#ffffff',pt:'plain',m:1,k:1}},
- {id:13,n:'Pashm',d:'Pashmina blend shawl',c:'shawl',t:'sale',p:6990,w:10990,L:{b:['#24252b','#4a4b55'],s:'#2f3e4e',tr:'#d9b46a',du:'#c8b49a',pa:'#2f3e4e',pt:'stripe',sh:1}},
- {id:14,n:'Mahrukh',d:'Bridal lehnga choli',c:'formal',t:'new',p:89000,L:{b:['#420a1c','#8a1430'],s:'#b3122f',tr:'#f2c14e',du:'#e0434f',pa:'#b3122f',pt:'floral'}},
- {id:15,n:'Aangan',d:'Unstitched karandi 3 piece',c:'unstitched',t:'',p:7490,L:{b:['#efe6dc','#d6c3ae'],s:'#7b4a2e',tr:'#f2d59a',du:'#c69c72',pa:'#7b4a2e',pt:'chevron'}},
- {id:16,n:'Raahi',d:'Cotton kurta for men',c:'men',t:'sale',p:3490,w:4590,L:{b:['#e8eef7','#c8d5e8'],s:'#e9eef6',tr:'#3c5a99',pa:'#e9eef6',pt:'stripe',m:1}}
+ {id:1,n:'Gullabo',d:'Hand-embroidered pink khaddar suit',c:'unstitched',t:'new',p:8990,L:{b:['#f6ebe2','#efc9d6'],s:'#e0218a',tr:'#f2b705',du:'#1c2a5e',pa:'#e0218a',pt:'dots'}},
+ {id:2,n:'Sitara',d:'Velvet with tilla stars',c:'formal',t:'new',p:24500,L:{b:['#111a3d','#1c2a5e'],s:'#7a1040',tr:'#f2b705',du:'#d6176f',pa:'#2b2827',pt:'dots'}},
+ {id:3,n:'Neelum',d:'Cobalt khaddar kurta set',c:'pret',t:'sale',p:4490,w:5990,L:{b:['#efe0d5','#d9c6b8'],s:'#1f5fae',tr:'#f2b705',du:'#e0218a',pa:'#1f5fae',pt:'plain'}},
+ {id:4,n:'Imperial',d:'Ivory organza with dabka',c:'formal',t:'',p:18900,L:{b:['#f6ebe2','#e4ccb6'],s:'#f1e4cf',tr:'#b08a2e',du:'#d6176f',pa:'#f1e4cf',pt:'plain'}},
+ {id:5,n:'Chunri',d:'Bandhani print 2 piece',c:'unstitched',t:'sale',p:3990,w:5490,L:{b:['#fbe7a8','#f2b705'],s:'#e0218a',tr:'#ffffff',du:'#1c2a5e',pa:'#1c2a5e',pt:'dots'}},
+ {id:6,n:'Zarbaft',d:'Jacquard kurta for men',c:'men',t:'new',p:7990,L:{b:['#efe0d5','#c9b38a'],s:'#1a1410',tr:'#f2b705',pa:'#f6ebe2',pt:'chevron',m:1}},
+ {id:7,n:'Shahzeb',d:'Embroidered waistcoat set',c:'men',t:'',p:12900,L:{b:['#1a1410','#3b3026'],s:'#f6ebe2',tr:'#f2b705',pa:'#f6ebe2',pt:'plain',m:1,v:'#1d2f5e'}},
+ {id:8,n:'Pari',d:'Girls embroidered frock',c:'kids',t:'new',p:3490,L:{b:['#f1e2c8','#e0c08e'],s:'#c8553d',tr:'#f6ebe2',du:'#f2b705',pa:'#c8553d',pt:'dots',k:1}},
+ {id:9,n:'Chinar',d:'Pure wool embroidered shawl',c:'shawl',t:'new',p:9990,L:{b:['#2b1d14','#5a3d26'],s:'#efe0d5',tr:'#d6176f',du:'#1d2f5e',pa:'#efe0d5',pt:'paisley',sh:1}},
+ {id:10,n:'Firozi',d:'Turquoise cambric 3 piece',c:'unstitched',t:'',p:6490,L:{b:['#e6efe9','#bcd7d2'],s:'#1b9aa0',tr:'#ffffff',du:'#e0218a',pa:'#1b9aa0',pt:'floral'}},
+ {id:11,n:'Dilkash',d:'Raw silk co-ord set',c:'pret',t:'sale',p:7190,w:8990,L:{b:['#f0dca8','#d6b46a'],s:'#d6176f',tr:'#f2b705',pa:'#1a1410',pt:'paisley'}},
+ {id:12,n:'Ahan',d:'Boys kurta pajama',c:'kids',t:'',p:2990,L:{b:['#efe0d5','#cdb994'],s:'#f6ebe2',tr:'#1d2f5e',pa:'#f6ebe2',pt:'plain',m:1,k:1}},
+ {id:13,n:'Pashm',d:'Pashmina blend shawl',c:'shawl',t:'sale',p:6990,w:10990,L:{b:['#1a1410','#3d342c'],s:'#1d2f5e',tr:'#f2b705',du:'#d6176f',pa:'#1d2f5e',pt:'stripe',sh:1}},
+ {id:14,n:'Mahrukh',d:'Bridal lehnga choli',c:'formal',t:'new',p:89000,L:{b:['#3a0d0d','#8a1a1a'],s:'#d6176f',tr:'#f2b705',du:'#c8553d',pa:'#d6176f',pt:'floral'}},
+ {id:15,n:'Aangan',d:'Unstitched karandi 3 piece',c:'unstitched',t:'',p:7490,L:{b:['#efe0d5','#c9ad7e'],s:'#5a3d26',tr:'#e4c47a',du:'#b08a5a',pa:'#5a3d26',pt:'chevron'}},
+ {id:16,n:'Raahi',d:'Cotton kurta for men',c:'men',t:'sale',p:3490,w:4590,L:{b:['#e6e0d0','#c4c0b0'],s:'#f6ebe2',tr:'#1d2f5e',pa:'#f6ebe2',pt:'stripe',m:1}}
 ];
 const CATS=[['unstitched','Unstitched',5],['pret','Ready to wear',3],['formal','Formals',2],['men','Men',7],['kids','Kids',8],['shawl','Shawls',9]];
 const SIZES=['XS','S','M','L','XL'];
@@ -475,7 +517,7 @@ let cart=st('cart')||[],wish=st('wish')||[],cur='PKR',filter='all',sort='f';
 const fmt=n=>cur==='PKR'?'Rs '+n.toLocaleString('en-PK'):'$'+Math.round(n/280).toLocaleString('en-US');
 
 /* ---------- announcement ---------- */
-const ann=['Winter sale: up to 40% off shawls','Free delivery on orders over Rs 5,000','New festive formals just landed','Cash on delivery across Pakistan','Easy 14-day exchange'];
+const ann=['Minimal made meaningful','Every piece hand-embroidered','Shop made-to-order styles','Free delivery on orders over Rs 5,000','Cash on delivery across Pakistan'];
 $('#tk').innerHTML=[...ann,...ann].map(a=>`<span>${a}</span>`).join('');
 
 /* ---------- nav + mega ---------- */
@@ -490,9 +532,9 @@ $('#mnavB').innerHTML=MENU.map((m,i)=>m.cols?`<button class="mh" data-acc="${i}"
 
 /* ---------- hero ---------- */
 const SL=[
- {k:'Winter festive 2026',h:'Velvet nights, <em>hand-finished</em>',s:'Rich velvets and organza layered with tilla and dabka work for the wedding season.',f:'formal',bg:['#1a0510','#5b0e2d'],glow:'#f2a900',figs:[14,2,4]},
- {k:'Unstitched lawn',h:'Prints that <em>remember</em> spring',s:'Block-printed lawn and cambric, cut to your own style. Three-piece suits from Rs 3,990.',f:'unstitched',bg:['#06232a','#0f4f5c'],glow:'#ffd49a',figs:[1,10,5]},
- {k:'The menswear edit',h:'Quiet tailoring for <em>long evenings</em>',s:'Jacquard kurtas, waistcoats and boski in tones made for dholki to valima.',f:'men',bg:['#121216','#3a3742'],glow:'#c9a24a',figs:[7,6,16]}
+ {k:'Gullabo collection',h:'Gulabi, <em>stitched by hand</em>',s:'Hot pink kurtas with chunri dupattas and tiny embroidered buttis, made to order in your size.',f:'unstitched',bg:['#4a0a2a','#b0145c'],ur:'گلابی',glow:'#f2b705',figs:[1,5,4]},
+ {k:'Neelum collection',h:'Neelum blue for <em>old city days</em>',s:'Cobalt khaddar sets for scooter rides through the old city, finished with hand-worked trims.',f:'pret',bg:['#0b1f4a','#1f5fae'],ur:'نیلم',glow:'#e4c47a',figs:[3,10,16]},
+ {k:'Imperial and Sitara',h:'Old school <em>festive</em> glow',s:'Velvet, tilla and dabka for mehndi to valima, plus the men\u2019s edit to match.',f:'formal',bg:['#140d0a','#3d2a1c'],ur:'ستارہ',glow:'#f2b705',figs:[2,7,4]}
 ];
 function heroSvg(s,n){
  const g='hg'+n,r='hr'+n,j='hj'+n;
@@ -507,7 +549,7 @@ function heroSvg(s,n){
  <rect y="820" width="1600" height="80" fill="#000" opacity=".25"/>${figs}</svg>`;
 }
 $('#slides').innerHTML=SL.map((s,n)=>`<div class="sl${n?'':' on'}" role="group" aria-label="${n+1} of ${SL.length}"><div class="bg">${heroSvg(s,n)}</div><div class="rays"></div><div class="scrim"></div>
- <div class="ht"><div class="wrap"><p class="k">${s.k}</p><h1>${s.h}</h1><p class="s">${s.s}</p><div class="cta"><button class="btn light" data-f="${s.f}">Shop now <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><a class="btn light" href="#look" style="border-color:transparent">View lookbook</a></div></div></div></div>`).join('');
+ <div class="ht"><div class="wrap"><p class="k">${s.k}</p>${s.ur?`<span class="ur" lang="ur">${s.ur}</span>`:''}<h1>${s.h}</h1><p class="s">${s.s}</p><div class="cta"><button class="btn light" data-f="${s.f}">Shop now <svg class="ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><a class="btn light" href="#look" style="border-color:transparent">View lookbook</a></div></div></div></div>`).join('');
 $('#bars').innerHTML=SL.map((s,n)=>`<button data-go="${n}" aria-label="Go to slide ${n+1}"><i><b></b></i><span>${s.k}</span></button>`).join('');
 let hi=0,el=0,last=performance.now(),paused=false;const DUR=7000;
 const slides=$$('.sl'),fills=$$('#bars b');
@@ -518,7 +560,7 @@ requestAnimationFrame(tick);
 $('#hero').addEventListener('mouseenter',()=>paused=true);$('#hero').addEventListener('mouseleave',()=>paused=false);
 $('#hp').onclick=()=>go(hi-1);$('#hn').onclick=()=>go(hi+1);
 const hero=$('#hero');
-for(let i=0;i<14;i++){const p=document.createElement('span');p.className='petal';p.style.left=(10+Math.random()*95)+'%';p.style.animationDuration=(9+Math.random()*9)+'s';p.style.animationDelay=(-Math.random()*15)+'s';p.style.transform='scale('+(.5+Math.random())+')';if(i%3===0)p.style.background='#f6c6c9';hero.appendChild(p)}
+for(let i=0;i<14;i++){const p=document.createElement('span');p.className='petal';p.style.left=(10+Math.random()*95)+'%';p.style.animationDuration=(9+Math.random()*9)+'s';p.style.animationDelay=(-Math.random()*15)+'s';p.style.transform='scale('+(.5+Math.random())+')';if(i%3===0)p.style.background='#f0c76a';hero.appendChild(p)}
 
 /* ---------- categories ---------- */
 $('#cats').innerHTML=CATS.map((c,i)=>`<div class="cat rv" style="transition-delay:${i*.08}s" data-f="${c[0]}" tabindex="0" role="button"><div class="im">${look(byId(c[2]).L)}</div><h3>${c[1]}</h3></div>`).join('');
@@ -551,10 +593,10 @@ $('#lp').onclick=()=>$('#lk').scrollBy({left:-$('#lk').clientWidth*.8,behavior:'
 $('#ln').onclick=()=>$('#lk').scrollBy({left:$('#lk').clientWidth*.8,behavior:'smooth'});
 $('#lk').addEventListener('keydown',e=>{if(e.key==='ArrowRight')$('#ln').click();if(e.key==='ArrowLeft')$('#lp').click()});
 (function(){let pet='';for(let a=0;a<12;a++){const r=a*Math.PI/6;pet+=`<path d="M300 300Q${(300+Math.cos(r-.25)*150).toFixed(0)} ${(300+Math.sin(r-.25)*150).toFixed(0)} ${(300+Math.cos(r)*210).toFixed(0)} ${(300+Math.sin(r)*210).toFixed(0)}Q${(300+Math.cos(r+.25)*150).toFixed(0)} ${(300+Math.sin(r+.25)*150).toFixed(0)} 300 300"/>`}
- $('#craftArt').innerHTML=`<svg viewBox="0 0 600 600" aria-hidden="true"><rect width="600" height="600" fill="#5b0e2d"/><g class="draw" fill="none" stroke="#f2a900" stroke-width="2">${pet}<circle cx="300" cy="300" r="240"/><circle cx="300" cy="300" r="90"/><circle cx="300" cy="300" r="40"/></g><circle cx="300" cy="300" r="14" fill="#f2a900"/><rect x="22" y="22" width="556" height="556" fill="none" stroke="#f6c6c9" stroke-opacity=".5"/></svg>`;})();
-$('#ig').innerHTML=[1,9,2,10,6,13].map((id,i)=>`<a href="https://instagram.com" aria-label="Instagram post">${i%2?swatch(byId(id).L):look(byId(id).L)}</a>`).join('');
+ $('#craftArt').innerHTML=`<svg viewBox="0 0 600 600" aria-hidden="true"><rect width="600" height="600" fill="#1d2f5e"/><g class="draw" fill="none" stroke="#f2b705" stroke-width="2">${pet}<circle cx="300" cy="300" r="240"/><circle cx="300" cy="300" r="90"/><circle cx="300" cy="300" r="40"/></g><circle cx="300" cy="300" r="14" fill="#f2b705"/><rect x="22" y="22" width="556" height="556" fill="none" stroke="#f0c76a" stroke-opacity=".5"/></svg>`;})();
+$('#ig').innerHTML=[1,9,2,10,6,13].map((id,i)=>`<a href="https://www.instagram.com/advaar.pk/" aria-label="Instagram post">${i%2?swatch(byId(id).L):look(byId(id).L)}</a>`).join('');
 (function(){const L=byId(9).L,L2=byId(13).L,a='p'+(uid++),b='p'+(uid++);
- $('#featArt').innerHTML=`<svg viewBox="0 0 1600 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><defs>${pat(a,L.pt,L.s,L.tr)}${pat(b,L2.pt,L2.s,L2.tr)}<radialGradient id="fgl" cx=".75" cy=".4" r=".6"><stop offset="0" stop-color="#a8452e" stop-opacity=".6"/><stop offset="1" stop-color="#2e0716" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="#2e0716"/><rect width="1600" height="800" fill="url(#fgl)"/>
+ $('#featArt').innerHTML=`<svg viewBox="0 0 1600 800" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><defs>${pat(a,L.pt,L.s,L.tr)}${pat(b,L2.pt,L2.s,L2.tr)}<radialGradient id="fgl" cx=".75" cy=".4" r=".6"><stop offset="0" stop-color="#d6176f" stop-opacity=".6"/><stop offset="1" stop-color="#121c3b" stop-opacity="0"/></radialGradient></defs><rect width="1600" height="800" fill="#121c3b"/><rect width="1600" height="800" fill="url(#fgl)"/>
  <path d="M900 800Q1000 300 1600 120V800Z" fill="url(#${a})" opacity=".35"/><g transform="translate(1000 40) scale(1.85)">${fig(L,a)}</g><g transform="translate(1320 160) scale(1.5)" opacity=".9">${fig(L2,b)}</g></svg>`;
  $('#popArt').innerHTML=look(byId(4).L);})();
 
