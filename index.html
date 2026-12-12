@@ -7,7 +7,7 @@
 <meta name="claude:search" content="A demo online store for a Pakistani clothing brand, with a cinematic hero slider, mega menu, product grid, quick view, cart, wishlist and search. Visitors browse unstitched lawn, ready-to-wear, formals, menswear, kids and shawls priced in rupees. Deep wine and marigold palette with illustrated garments on Mughal arches. Similar to an e-commerce fashion website or Shopify clothing theme.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Noto+Nastaliq+Urdu:wght@600&family=Spectral:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Spectral:ital,wght@0,400;0,500;1,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{color-scheme:light;--wine:#1c2a5e;--wine2:#111a3d;--acc:#d6176f;--gold:#f2b705;--blush:#efd9cc;--bg:#f6ebe2;--ink:#2b2827;--mute:#62574f;--line:#dcc4b3;--card:#efe0d5;--ease:cubic-bezier(.7,0,.2,1)}
@@ -240,7 +240,7 @@ nav.main>div:hover .mega,nav.main>div:focus-within .mega{opacity:1;visibility:vi
 .lnav{display:flex;gap:10px}.lnav .arr{color:var(--ink);border-color:var(--line)}
 </style>
 <section class="sec" id="look"><div class="wrap">
- <div class="sh rv"><div><h2>The festive lookbook</h2><p>Six ways to dress for mehndi, baraat and everything in between.</p></div>
+ <div class="sh rv"><div><h2>The heritage lookbook</h2><p>Six ways to dress for every wedding function and everything in between.</p></div>
   <div class="lnav"><button class="arr" id="lp" aria-label="Previous look"><svg class="ico" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button class="arr" id="ln" aria-label="Next look"><svg class="ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
  <div class="lk" id="lk" tabindex="0" aria-label="Lookbook"></div>
 </div></section>
@@ -488,22 +488,22 @@ function swatch(L,label){
 
 /* ---------- data (replace with real photos later) ---------- */
 const P=[
- {id:1,n:'Gullabo',d:'Hand-embroidered pink khaddar suit',c:'unstitched',t:'new',p:8990,L:{b:['#f6ebe2','#efc9d6'],s:'#e0218a',tr:'#f2b705',du:'#1c2a5e',pa:'#e0218a',pt:'dots'}},
- {id:2,n:'Sitara',d:'Velvet with tilla stars',c:'formal',t:'new',p:24500,L:{b:['#111a3d','#1c2a5e'],s:'#7a1040',tr:'#f2b705',du:'#d6176f',pa:'#2b2827',pt:'dots'}},
- {id:3,n:'Neelum',d:'Cobalt khaddar kurta set',c:'pret',t:'sale',p:4490,w:5990,L:{b:['#efe0d5','#d9c6b8'],s:'#1f5fae',tr:'#f2b705',du:'#e0218a',pa:'#1f5fae',pt:'plain'}},
- {id:4,n:'Imperial',d:'Ivory organza with dabka',c:'formal',t:'',p:18900,L:{b:['#f6ebe2','#e4ccb6'],s:'#f1e4cf',tr:'#b08a2e',du:'#d6176f',pa:'#f1e4cf',pt:'plain'}},
- {id:5,n:'Chunri',d:'Bandhani print 2 piece',c:'unstitched',t:'sale',p:3990,w:5490,L:{b:['#fbe7a8','#f2b705'],s:'#e0218a',tr:'#ffffff',du:'#1c2a5e',pa:'#1c2a5e',pt:'dots'}},
- {id:6,n:'Zarbaft',d:'Jacquard kurta for men',c:'men',t:'new',p:7990,L:{b:['#efe0d5','#c9b38a'],s:'#1a1410',tr:'#f2b705',pa:'#f6ebe2',pt:'chevron',m:1}},
- {id:7,n:'Shahzeb',d:'Embroidered waistcoat set',c:'men',t:'',p:12900,L:{b:['#1a1410','#3b3026'],s:'#f6ebe2',tr:'#f2b705',pa:'#f6ebe2',pt:'plain',m:1,v:'#1d2f5e'}},
- {id:8,n:'Pari',d:'Girls embroidered frock',c:'kids',t:'new',p:3490,L:{b:['#f1e2c8','#e0c08e'],s:'#c8553d',tr:'#f6ebe2',du:'#f2b705',pa:'#c8553d',pt:'dots',k:1}},
- {id:9,n:'Chinar',d:'Pure wool embroidered shawl',c:'shawl',t:'new',p:9990,L:{b:['#2b1d14','#5a3d26'],s:'#efe0d5',tr:'#d6176f',du:'#1d2f5e',pa:'#efe0d5',pt:'paisley',sh:1}},
- {id:10,n:'Firozi',d:'Turquoise cambric 3 piece',c:'unstitched',t:'',p:6490,L:{b:['#e6efe9','#bcd7d2'],s:'#1b9aa0',tr:'#ffffff',du:'#e0218a',pa:'#1b9aa0',pt:'floral'}},
- {id:11,n:'Dilkash',d:'Raw silk co-ord set',c:'pret',t:'sale',p:7190,w:8990,L:{b:['#f0dca8','#d6b46a'],s:'#d6176f',tr:'#f2b705',pa:'#1a1410',pt:'paisley'}},
- {id:12,n:'Ahan',d:'Boys kurta pajama',c:'kids',t:'',p:2990,L:{b:['#efe0d5','#cdb994'],s:'#f6ebe2',tr:'#1d2f5e',pa:'#f6ebe2',pt:'plain',m:1,k:1}},
- {id:13,n:'Pashm',d:'Pashmina blend shawl',c:'shawl',t:'sale',p:6990,w:10990,L:{b:['#1a1410','#3d342c'],s:'#1d2f5e',tr:'#f2b705',du:'#d6176f',pa:'#1d2f5e',pt:'stripe',sh:1}},
- {id:14,n:'Mahrukh',d:'Bridal lehnga choli',c:'formal',t:'new',p:89000,L:{b:['#3a0d0d','#8a1a1a'],s:'#d6176f',tr:'#f2b705',du:'#c8553d',pa:'#d6176f',pt:'floral'}},
- {id:15,n:'Aangan',d:'Unstitched karandi 3 piece',c:'unstitched',t:'',p:7490,L:{b:['#efe0d5','#c9ad7e'],s:'#5a3d26',tr:'#e4c47a',du:'#b08a5a',pa:'#5a3d26',pt:'chevron'}},
- {id:16,n:'Raahi',d:'Cotton kurta for men',c:'men',t:'sale',p:3490,w:4590,L:{b:['#e6e0d0','#c4c0b0'],s:'#f6ebe2',tr:'#1d2f5e',pa:'#f6ebe2',pt:'stripe',m:1}}
+ {id:1,n:'Rose Heritage',d:'Hand-embroidered pink suit',c:'unstitched',t:'new',p:8990,L:{b:['#f6ebe2','#efc9d6'],s:'#e0218a',tr:'#f2b705',du:'#1c2a5e',pa:'#e0218a',pt:'dots'}},
+ {id:2,n:'Starlight',d:'Velvet with gold star embroidery',c:'formal',t:'new',p:24500,L:{b:['#111a3d','#1c2a5e'],s:'#7a1040',tr:'#f2b705',du:'#d6176f',pa:'#2b2827',pt:'dots'}},
+ {id:3,n:'Royal Blue',d:'Cobalt cotton kurta set',c:'pret',t:'sale',p:4490,w:5990,L:{b:['#efe0d5','#d9c6b8'],s:'#1f5fae',tr:'#f2b705',du:'#e0218a',pa:'#1f5fae',pt:'plain'}},
+ {id:4,n:'Imperial Ivory',d:'Ivory organza with gold work',c:'formal',t:'',p:18900,L:{b:['#f6ebe2','#e4ccb6'],s:'#f1e4cf',tr:'#b08a2e',du:'#d6176f',pa:'#f1e4cf',pt:'plain'}},
+ {id:5,n:'Polka Classic',d:'Tie-dye print 2 piece',c:'unstitched',t:'sale',p:3990,w:5490,L:{b:['#fbe7a8','#f2b705'],s:'#e0218a',tr:'#ffffff',du:'#1c2a5e',pa:'#1c2a5e',pt:'dots'}},
+ {id:6,n:'Heritage Weave',d:'Jacquard kurta for men',c:'men',t:'new',p:7990,L:{b:['#efe0d5','#c9b38a'],s:'#1a1410',tr:'#f2b705',pa:'#f6ebe2',pt:'chevron',m:1}},
+ {id:7,n:'The Gentleman',d:'Embroidered waistcoat set',c:'men',t:'',p:12900,L:{b:['#1a1410','#3b3026'],s:'#f6ebe2',tr:'#f2b705',pa:'#f6ebe2',pt:'plain',m:1,v:'#1d2f5e'}},
+ {id:8,n:'Little Rose',d:'Girls embroidered frock',c:'kids',t:'new',p:3490,L:{b:['#f1e2c8','#e0c08e'],s:'#c8553d',tr:'#f6ebe2',du:'#f2b705',pa:'#c8553d',pt:'dots',k:1}},
+ {id:9,n:'Autumn Wool',d:'Pure wool embroidered shawl',c:'shawl',t:'new',p:9990,L:{b:['#2b1d14','#5a3d26'],s:'#efe0d5',tr:'#d6176f',du:'#1d2f5e',pa:'#efe0d5',pt:'paisley',sh:1}},
+ {id:10,n:'Turquoise Days',d:'Turquoise cotton 3 piece',c:'unstitched',t:'',p:6490,L:{b:['#e6efe9','#bcd7d2'],s:'#1b9aa0',tr:'#ffffff',du:'#e0218a',pa:'#1b9aa0',pt:'floral'}},
+ {id:11,n:'Golden Hour',d:'Raw silk co-ord set',c:'pret',t:'sale',p:7190,w:8990,L:{b:['#f0dca8','#d6b46a'],s:'#d6176f',tr:'#f2b705',pa:'#1a1410',pt:'paisley'}},
+ {id:12,n:'Little Gent',d:'Boys kurta set',c:'kids',t:'',p:2990,L:{b:['#efe0d5','#cdb994'],s:'#f6ebe2',tr:'#1d2f5e',pa:'#f6ebe2',pt:'plain',m:1,k:1}},
+ {id:13,n:'Midnight Wrap',d:'Pashmina blend shawl',c:'shawl',t:'sale',p:6990,w:10990,L:{b:['#1a1410','#3d342c'],s:'#1d2f5e',tr:'#f2b705',du:'#d6176f',pa:'#1d2f5e',pt:'stripe',sh:1}},
+ {id:14,n:'Bridal Ruby',d:'Hand-embroidered bridal set',c:'formal',t:'new',p:89000,L:{b:['#3a0d0d','#8a1a1a'],s:'#d6176f',tr:'#f2b705',du:'#c8553d',pa:'#d6176f',pt:'floral'}},
+ {id:15,n:'Courtyard',d:'Unstitched wool 3 piece',c:'unstitched',t:'',p:7490,L:{b:['#efe0d5','#c9ad7e'],s:'#5a3d26',tr:'#e4c47a',du:'#b08a5a',pa:'#5a3d26',pt:'chevron'}},
+ {id:16,n:'Wanderer',d:'Cotton kurta for men',c:'men',t:'sale',p:3490,w:4590,L:{b:['#e6e0d0','#c4c0b0'],s:'#f6ebe2',tr:'#1d2f5e',pa:'#f6ebe2',pt:'stripe',m:1}}
 ];
 const CATS=[['unstitched','Unstitched',5],['pret','Ready to wear',3],['formal','Formals',2],['men','Men',7],['kids','Kids',8],['shawl','Shawls',9]];
 const SIZES=['XS','S','M','L','XL'];
@@ -523,8 +523,8 @@ $('#tk').innerHTML=[...ann,...ann].map(a=>`<span>${a}</span>`).join('');
 /* ---------- nav + mega ---------- */
 const MENU=[
  {n:'New in',f:'new'},
- {n:'Women',f:'women',cols:[['Unstitched',['Lawn','Cambric','Khaddar','Karandi','Velvet'],'unstitched'],['Ready to wear',['Kurtas','2 piece','3 piece','Co-ord sets'],'pret'],['Formals',['Luxury pret','Festive','Bridal','Party wear'],'formal'],['Accessories',['Dupattas','Shawls','Clutches','Jewellery'],'shawl']],promo:2},
- {n:'Men',f:'men',cols:[['Eastern',['Kurtas','Shalwar kameez','Waistcoats'],'men'],['Unstitched',['Wash and wear','Cotton','Boski'],'men'],['Occasion',['Wedding','Eid edit'],'men'],['Accessories',['Shawls','Khussa'],'shawl']],promo:7},
+ {n:'Women',f:'women',cols:[['Unstitched',['Lawn','Cambric','Cotton','Wool','Velvet'],'unstitched'],['Ready to wear',['Kurtas','2 piece','3 piece','Co-ord sets'],'pret'],['Formals',['Luxury pret','Festive','Bridal','Party wear'],'formal'],['Accessories',['Scarves','Shawls','Clutches','Jewellery'],'shawl']],promo:2},
+ {n:'Men',f:'men',cols:[['Eastern',['Kurtas','Two piece suits','Waistcoats'],'men'],['Unstitched',['Wash and wear','Cotton','Silk'],'men'],['Occasion',['Wedding','Festive edit'],'men'],['Accessories',['Shawls','Footwear'],'shawl']],promo:7},
  {n:'Kids',f:'kids'},{n:'Shawls',f:'shawl'},{n:'Sale',f:'sale',cls:'sale'}
 ];
 $('#nav').innerHTML=MENU.map(m=>`<div><a href="#shop" data-f="${m.f}" class="${m.cls||''}">${m.n}</a>${m.cols?`<div class="mega"><div class="wrap">${m.cols.map(c=>`<div><h4>${c[0]}</h4>${c[1].map(x=>`<a href="#shop" data-f="${c[2]}">${x}</a>`).join('')}</div>`).join('')}<a class="promo" href="#shop" data-f="${byId(m.promo).c}">${look(byId(m.promo).L)}<span>${byId(m.promo).n} edit</span></a></div></div>`:''}</div>`).join('');
@@ -532,9 +532,9 @@ $('#mnavB').innerHTML=MENU.map((m,i)=>m.cols?`<button class="mh" data-acc="${i}"
 
 /* ---------- hero ---------- */
 const SL=[
- {k:'Gullabo collection',h:'Gulabi, <em>stitched by hand</em>',s:'Hot pink kurtas with chunri dupattas and tiny embroidered buttis, made to order in your size.',f:'unstitched',bg:['#4a0a2a','#b0145c'],ur:'گلابی',glow:'#f2b705',figs:[1,5,4]},
- {k:'Neelum collection',h:'Neelum blue for <em>old city days</em>',s:'Cobalt khaddar sets for scooter rides through the old city, finished with hand-worked trims.',f:'pret',bg:['#0b1f4a','#1f5fae'],ur:'نیلم',glow:'#e4c47a',figs:[3,10,16]},
- {k:'Imperial and Sitara',h:'Old school <em>festive</em> glow',s:'Velvet, tilla and dabka for mehndi to valima, plus the men\u2019s edit to match.',f:'formal',bg:['#140d0a','#3d2a1c'],ur:'ستارہ',glow:'#f2b705',figs:[2,7,4]}
+ {k:'The Rose collection',h:'Pretty in pink, <em>stitched by hand</em>',s:'Hot pink kurtas with polka-dot scarves and tiny embroidered motifs, made to order in your size.',f:'unstitched',bg:['#4a0a2a','#b0145c'],glow:'#f2b705',figs:[1,5,4]},
+ {k:'Royal Blue collection',h:'Old city blues, <em>made to order</em>',s:'Cobalt cotton sets for scooter rides through the old city, finished with hand-worked trims.',f:'pret',bg:['#0b1f4a','#1f5fae'],glow:'#e4c47a',figs:[3,10,16]},
+ {k:'Imperial and Starlight',h:'Old school <em>festive</em> glow',s:'Velvet with gold thread embroidery for every wedding function, plus a matching men’s edit.',f:'formal',bg:['#140d0a','#3d2a1c'],glow:'#f2b705',figs:[2,7,4]}
 ];
 function heroSvg(s,n){
  const g='hg'+n,r='hr'+n,j='hj'+n;
@@ -587,7 +587,7 @@ function renderGrid(){
 }
 
 /* ---------- lookbook, craft, insta, feature ---------- */
-const LK=[[14,'Baraat red','Bridal lehnga in hand-cut zardozi'],[2,'Mehndi night','Velvet with tilla borders'],[4,'Nikkah ivory','Organza in soft gold'],[7,'The groom’s side','Waistcoat and boski set'],[1,'Dholki brunch','Floral lawn, easy drape'],[9,'Winter wedding','Wool shawl over pret']];
+const LK=[[14,'Wedding red','Bridal set with gold hand embroidery'],[2,'Henna night','Velvet with gold borders'],[4,'Ceremony ivory','Organza in soft gold'],[7,'The groom’s side','Waistcoat and silk set'],[1,'Garden brunch','Pink cotton, easy drape'],[9,'Winter wedding','Wool shawl over ready to wear']];
 $('#lk').innerHTML=LK.map(l=>`<article>${look(byId(l[0]).L)}<div class="cap"><h3>${l[1]}</h3><p>${l[2]}</p><button class="btn sm light" data-q="${l[0]}">Shop the look</button></div></article>`).join('');
 $('#lp').onclick=()=>$('#lk').scrollBy({left:-$('#lk').clientWidth*.8,behavior:'smooth'});
 $('#ln').onclick=()=>$('#lk').scrollBy({left:$('#lk').clientWidth*.8,behavior:'smooth'});
